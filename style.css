@@ -1,0 +1,78 @@
+*, *::before, *::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+}
+
+.selection-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 2em 5em;
+    height: 10%;
+}
+h1 {
+    font-family: "Fascinate", system-ui;
+    text-transform: uppercase;
+    color: rgb(218, 54, 109)
+}
+.color-selection {
+display: flex;
+width: 40%;
+justify-content: space-around;
+align-items: center;
+}
+
+
+input {
+    padding: 0.2em;
+    height: 40px;
+}
+select{
+    width: 60%;
+    padding: 1em 1.5em;
+    border-radius: 5px;
+}
+button {
+    padding: 1em 1.5em;
+    border: 1px solid gray;
+    border-radius: 5px;
+    background-color: white;
+}
+
+.recommended-colors{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+   height: 90%;
+}
+
+.color-pick {
+height: 95%;
+margin-bottom: 1em;
+}
+
+#c1 {
+background-color: red;
+}
+#c2 {
+background-color: blue;
+}
+#c3 {
+background-color: green;
+}
+#c4 {
+background-color: purple;
+}
+
+#c5 {
+background-color: orange;
+
+}
+
+.color-name {
+    text-align: center;
+}
