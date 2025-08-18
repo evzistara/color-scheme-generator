@@ -10,19 +10,22 @@ body {
 }
 
 .selection-container {
-    display: flex;
-    justify-content: space-between;
-    padding: 2em 5em;
-    height: 10%;
+    padding: 1em 3em;
 }
 h1 {
     font-family: "Fascinate", system-ui;
     text-transform: uppercase;
+    margin-bottom: 1em;
+    text-align: center;
+}
+a {
+    text-decoration: none;
     color: rgb(218, 54, 109)
 }
 .color-selection {
 display: flex;
-width: 40%;
+flex-wrap: wrap;
+gap: 1em;
 justify-content: space-around;
 align-items: center;
 }
@@ -46,13 +49,19 @@ button {
 
 .recommended-colors{
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
-   height: 90%;
+    grid-template-columns: 1fr;
+   margin-top: 1em;
 }
 
-.color-pick {
-height: 95%;
-margin-bottom: 1em;
+.color-pick{
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+
 }
 
 #c1 {
@@ -75,4 +84,33 @@ background-color: orange;
 
 .color-name {
     text-align: center;
+}
+
+@media (min-width: 768px) {
+
+.recommended-colors{
+   height: 80vh;
+   grid-template-columns: repeat(5, 1fr);
+}
+
+.color-pick {
+height: 95%;
+margin-bottom: 1em;
+}
+}
+
+@media (min-width: 1280px){
+    .selection-container {
+     display: flex;
+    justify-content: space-between;
+    padding: 2em 5em;
+     height: 10%;
+    }
+
+    .color-selection {
+width: 60%;
+}
+h1 {
+    margin-bottom: 0;
+}
 }
