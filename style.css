@@ -5,8 +5,8 @@
 }
 
 body {
-    width: 100vw;
-    height: 100vh;
+    height: 100%;
+    min-height: 100dvh;
 }
 
 .selection-container {
@@ -18,10 +18,12 @@ h1 {
     margin-bottom: 1em;
     text-align: center;
 }
+
 a {
     text-decoration: none;
     color: rgb(218, 54, 109)
 }
+
 .color-selection {
 display: flex;
 flex-wrap: wrap;
@@ -50,18 +52,19 @@ button {
 .recommended-colors{
     display: grid;
     grid-template-columns: 1fr;
+    grid-auto-rows: 1fr;
    margin-top: 1em;
+   flex: 1 1 auto;
+   min-height: 0;
 }
 
-.color-pick{
-    height: 200px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: white;
-    font-weight: bold;
-    font-size: 1.2rem;
-
+.color-pick {
+  height: 100%;                 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-weight: 700;
 }
 
 #c1 {
@@ -88,28 +91,30 @@ background-color: orange;
 
 @media (min-width: 768px) {
 
-.recommended-colors{
-   height: 80vh;
-   grid-template-columns: repeat(5, 1fr);
-}
+    body {
+        display: flex;
+    flex-direction: column;
+    }
 
-.color-pick {
-height: 95%;
-margin-bottom: 1em;
+.recommended-colors{
+   grid-template-columns: repeat(5, 1fr);
 }
 }
 
 @media (min-width: 1280px){
-    .selection-container {
-     display: flex;
+  .selection-container {
+    display: flex;
+    align-items: center;
     justify-content: space-between;
+    gap: 2rem;
     padding: 2em 5em;
-     height: 10%;
-    }
+  }
+  .color-selection {
+    flex-wrap: nowrap;
+    gap: 1rem;
+    width: 40%;
+  }
 
-    .color-selection {
-width: 60%;
-}
 h1 {
     margin-bottom: 0;
 }
